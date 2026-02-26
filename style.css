@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+      font-family: "Rubik", sans-serif;
+      text-decoration: none;
+}
+
+.container{
+    width: 1300px;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    margin-bottom: 80px;
+}
+.nav_item{
+    display: flex;
+    gap: 35px; 
+    align-items: center;   
+}
+.nav_item a{
+    color: #363853;
+    font-size: 18px;    
+    transition: 0.5s;
+}
+.nav_item a:hover{
+    color: #FF6838;
+}
+.btn{
+    background-color: #FF6838;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    width: 100px;
+}
+.head_main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left h2{
+    color: #363853;
+    font-size: 66px;
+    margin-bottom: 30px;
+}
+span{
+    color: #FF6838;
+}
+.left p{
+     font-size: 20px;
+    line-height: 23px;
+    color: #363853;
+    margin-bottom: 30px;
+}
+.Explore{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+}
+.Explore button{
+    width: 150px;
+}
+.Explore p{
+    margin-top: 28px;
+}
+h2{
+     color: #363853;
+    font-size: 66px;
+    margin-bottom: 30px;
+   margin-left: 30px;
+}
+p{
+     font-size: 20px;
+    line-height: 23px;
+    color: #363853;
+    margin-bottom: 30px;
+}
+.hot{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+
+}
+.no{
+    margin-left: 200px;
+}
+.cold{
+font-size: 20px;
+    line-height: 23px;
+    color: #363853;
+    margin-bottom: 30px;
+}
+.one{
+    display: flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
